@@ -1,6 +1,3 @@
-# 6장 전체 코드 - API 병아리반(유튜브) (2026-09-04, 저자 윤문본 _02 기준)
-# 실행 조건: 스트림릿 클라우드 [Settings] → [Secrets]에 YOUTUBE_API_KEY 등록, 저장소에 fonts/NanumGothic.ttf
-# requirements.txt: google-api-python-client, plotly, kiwipiepy, wordcloud
 import re
 from collections import Counter
 from datetime import date
